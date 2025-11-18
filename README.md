@@ -326,6 +326,4 @@ This implementation is part of the LiveKit Agents challenge. For questions or is
 
 ---
 
-**Branch**: `feature/livekit-interrupt-handler-<yourname>`  
-**Author**: Your Name  
-**Date**: November 2025
+
